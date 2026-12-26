@@ -1,0 +1,11 @@
+bin/
+obj/
+*.pfx
+*.p12
+*.pem
+*.key
+*.exe
+*.xml
+*.pdf
+*.log
+*.user
