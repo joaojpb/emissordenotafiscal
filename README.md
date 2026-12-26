@@ -27,6 +27,14 @@ O executável será criado em `bin\EmissorNfse.exe`. O compilador utilizado é o
 5. Selecione o certificado, salve e teste em produção restrita. Só altere para ambiente 1 após validar com a contabilidade e testar o fluxo.
 6. Informe o CNPJ e o valor sem separador de milhar, por exemplo `1234,56`, e confirme a emissão.
 
+### Campos tributários
+
+Para ME/EPP, informe a alíquota nominal do Simples confirmada pela contabilidade no campo de alíquota SN. Para MEI, o aplicativo utiliza o indicador previsto para esse regime. Para não optantes, preencha os três percentuais estimados. Os campos não utilizados pelo regime podem ficar vazios. Outros tributos e situações especiais ainda exigem implementação e validação.
+
+## Compilação no GitHub
+
+O fluxo **Compilar Windows** gera o executável como artefato na aba Actions. A execução depende de GitHub Actions habilitado no repositório.
+
 ## Arquivos e recuperação
 
 Os arquivos ficam em `%LOCALAPPDATA%\EmissorNfse`. Cada tentativa guarda a DPS assinada e, quando recebidos, a resposta, o XML autorizado e o PDF. A pasta contém dados fiscais e deve ser protegida e incluída no backup. A chave privada e a senha não são gravadas pelo aplicativo.
